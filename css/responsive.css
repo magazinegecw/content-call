@@ -1,0 +1,228 @@
+/* ==========================================================================
+   GEC WAYANAD MAGAZINE — CONTENT CALL 2026–27
+   Responsive Layout Rules (1440px → 375px)
+   ========================================================================== */
+
+/* Laptop / Small Desktop (≤ 1024px) */
+@media (max-width: 1024px) {
+  .editorial-split {
+    gap: 2.75rem;
+  }
+
+  .gw-5,
+  .gw-13 {
+    opacity: 0.55;
+  }
+}
+
+/* Tablet Portrait (≤ 860px) */
+@media (max-width: 860px) {
+  .editorial-split {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .folio-stage {
+    min-height: 330px;
+    padding-top: 0.5rem;
+  }
+
+  .index-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+  }
+}
+
+/* Mobile Breakpoint (≤ 768px) */
+@media (max-width: 768px) {
+  :root {
+    --header-height: 68px;
+    --section-py: clamp(3.5rem, 9vw, 4.75rem);
+  }
+
+  .header-nav {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .hero {
+    padding-top: calc(var(--header-height) + 1.4rem);
+    padding-bottom: 4.5rem;
+  }
+
+  /* Keep literary ghost words airy & uncluttered on small screens */
+  .gw-5,
+  .gw-10,
+  .gw-12,
+  .gw-13,
+  .gw-14 {
+    display: none;
+  }
+
+  .gw-1 { top: 12%; left: 1%; font-size: 1.9rem; }
+  .gw-2 { top: 11%; right: 3%; font-size: 1.25rem; }
+  .gw-3 { top: 23%; left: -3%; font-size: 1.7rem; opacity: 0.65; }
+  .gw-4 { top: 22%; right: 1%; font-size: 2rem; opacity: 0.72; }
+  .gw-6 { top: 66%; right: 1%; font-size: 1.45rem; }
+  .gw-7 { top: 69%; left: -2%; font-size: 1.2rem; opacity: 0.65; }
+  .gw-8 { top: 77%; right: 3%; font-size: 1.75rem; }
+  .gw-9 { top: 80%; left: 2%; font-size: 1.9rem; }
+  .gw-11 { bottom: 6%; left: 12%; font-size: 1.35rem; opacity: 0.65; }
+
+  .index-row-btn {
+    grid-template-columns: 44px minmax(0, 1fr) auto 34px;
+    gap: 0.65rem;
+    padding: 1.15rem 0.25rem;
+  }
+
+  .index-row-btn:hover {
+    padding-inline: 0.55rem;
+  }
+
+  .index-en {
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    gap: 1.65rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.85rem;
+  }
+
+  .floating-badge {
+    width: 68px;
+    height: 68px;
+    left: 1rem;
+    bottom: 1rem;
+  }
+
+  .floating-badge-arrow {
+    font-size: 1.05rem;
+  }
+}
+
+/* Narrow Mobile (≤ 560px) */
+@media (max-width: 560px) {
+  .brand-emblem {
+    width: 32px;
+    height: 32px;
+  }
+
+  .brand-title {
+    font-size: 0.78rem;
+  }
+
+  .brand-sub {
+    font-size: 0.58rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2.15rem, 10.2vw, 3.1rem);
+  }
+
+  .hero-ml {
+    font-size: 1.02rem;
+    margin-bottom: 1.9rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-actions .btn-primary {
+    width: 100%;
+    max-width: 295px;
+  }
+
+  .folio-sheet--back {
+    width: min(260px, 84%);
+    height: 290px;
+    transform: rotate(-6deg) translate(-14px, 10px);
+  }
+
+  .folio-sheet--front {
+    width: min(268px, 88%);
+    min-height: 300px;
+    padding: 1.35rem 1.3rem 1.25rem;
+  }
+
+  .form-grid,
+  .review-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .stepper-label {
+    display: none;
+  }
+
+  .modal-card {
+    padding: 1.55rem 1.25rem;
+    max-height: calc(100vh - 1.5rem);
+  }
+
+  .contact-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+    padding: 1rem;
+  }
+
+  .contact-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .form-actions {
+    flex-wrap: wrap;
+  }
+
+  .form-actions .btn {
+    flex: 1;
+    min-width: 120px;
+    padding-inline: 1.1rem;
+  }
+
+  .closing-action .btn-lg {
+    width: 100%;
+    max-width: 310px;
+    padding: 1.08rem 1.5rem;
+  }
+}
+
+/* Very Small Mobile (≤ 380px) */
+@media (max-width: 380px) {
+  .hero-title {
+    font-size: 1.98rem;
+  }
+
+  .closing-heading {
+    font-size: 2.1rem;
+  }
+
+  .index-ml {
+    font-size: 1.25rem;
+  }
+
+  .index-en {
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+  }
+
+  .floating-badge {
+    width: 60px;
+    height: 60px;
+    left: 0.75rem;
+    bottom: 0.75rem;
+  }
+}

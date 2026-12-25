@@ -1,0 +1,84 @@
+/* ==========================================================================
+   GEC WAYANAD MAGAZINE — CONTENT CALL 2026–27
+   Central Design Tokens
+   Tuned directly to the GEC Wayanad Magazine Editorial Call visual system:
+   ~80% warm dark charcoal/brown canvas | ~15% warm white/gray type | ~5% orange accent
+   ========================================================================== */
+
+:root {
+  /* Core Palette — Surfaces */
+  --bg-canvas: #24201c;            /* Warm very-dark charcoal/brown base */
+  --bg-canvas-deep: #1c1916;       /* Subtle tonal band shift */
+  --bg-canvas-soft: #2a2521;       /* Soft elevated warm tint */
+  --bg-card: #11100f;              /* Near-black primary panel/card */
+  --bg-card-elevated: #171513;     /* Hovered / layered card surface */
+  --bg-card-inner: #27231f;        /* Nested card surface (matches contact modal rows) */
+  --bg-nav-pill: rgba(16, 15, 14, 0.88);
+  --bg-footer: #100f0e;            /* Near-black final magazine page */
+  --bg-overlay: rgba(12, 10, 9, 0.78);
+
+  /* Typography Colors */
+  --text-primary: #f5f1ec;         /* Warm off-white */
+  --text-secondary: #a8a098;       /* Muted warm gray */
+  --text-muted: #787068;           /* Quiet metadata & captions */
+  --text-ghost: rgba(235, 228, 220, 0.085); /* Hero background words */
+  --text-ghost-strong: rgba(235, 228, 220, 0.12);
+
+  /* Brand Accent — Editorial Orange & Badge Yellow */
+  --accent: #f45a1f;               /* Primary editorial orange */
+  --accent-bright: #ff7e3d;        /* Warm glowing CTA highlight */
+  --accent-cta-start: #ff8e4d;     /* Matches Editorial Call pill gradient */
+  --accent-cta-end: #f45a1f;
+  --accent-soft: rgba(244, 90, 31, 0.12);
+  --accent-border: rgba(244, 90, 31, 0.42);
+  --accent-glow: rgba(255, 122, 56, 0.42);
+  --accent-glow-strong: rgba(255, 122, 56, 0.58);
+  --badge-yellow: #fcd116;         /* Signature floating circular badge */
+  --badge-yellow-ink: #171411;
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(255, 248, 240, 0.08);
+  --border-medium: rgba(255, 248, 240, 0.14);
+  --border-strong: rgba(255, 248, 240, 0.22);
+
+  /* Typography Families (English + reliable Malayalam Unicode fallbacks) */
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-ml: 'Manjari', 'Noto Sans Malayalam', 'Nirmala UI', 'Malayalam Sangam MN', 'Kohinoor Malayalam', sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.72rem;
+  --text-sm: 0.85rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.05rem, 1.3vw, 1.2rem);
+  --text-xl: clamp(1.3rem, 2vw, 1.65rem);
+  --text-2xl: clamp(1.8rem, 3.2vw, 2.7rem);
+  --text-3xl: clamp(2.2rem, 4.6vw, 3.9rem);
+  --text-hero: clamp(2.7rem, 7vw, 6.2rem);
+
+  /* Spacing & Layout — Compact literary pacing (2–4 desktop screens) */
+  --container-max: 1220px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-py: clamp(4.25rem, 7.5vw, 6.75rem);
+  --header-height: 76px;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 24px 60px -30px rgba(0, 0, 0, 0.65);
+  --shadow-modal: 0 36px 90px -20px rgba(0, 0, 0, 0.82);
+  --shadow-cta: 0 0 34px rgba(255, 118, 48, 0.42), 0 12px 28px -10px rgba(244, 90, 31, 0.55);
+  --shadow-cta-hover: 0 0 46px rgba(255, 126, 61, 0.58), 0 16px 34px -10px rgba(244, 90, 31, 0.7);
+  --shadow-badge: 0 12px 32px -8px rgba(0, 0, 0, 0.55);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 220ms;
+  --duration-base: 360ms;
+  --duration-slow: 720ms;
+}

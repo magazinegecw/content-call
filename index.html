@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="GEC Wayanad Magazine Content Call 2026–27. Don't just read the magazine — help create it. നിങ്ങളുടെ വാക്കുകൾക്ക് ഇവിടെ ഒരു ഇടമുണ്ട്."
+  />
+  <meta name="theme-color" content="#24201c" />
+  <title>Content Call 2026–27 — GEC Wayanad Magazine</title>
+
+  <!-- Fonts: Contemporary editorial sans + Malayalam literary Unicode font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manjari:wght@400;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Relative stylesheet paths for GitHub Pages compatibility -->
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ========================================================================
+       HEADER — Minimal editorial bar (NO Submit in nav)
+       ======================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand-link" aria-label="GEC Wayanad Magazine — Home">
+        <img
+          src="./assets/gecw-emblem.svg"
+          alt="Government Engineering College Wayanad emblem"
+          class="brand-emblem"
+          id="brand-emblem"
+          width="36"
+          height="36"
+        />
+        <span class="brand-text">
+          <span class="brand-title">GEC WAYANAD</span>
+          <span class="brand-sub">COLLEGE UNION 26–27</span>
+        </span>
+      </a>
+
+      <!-- Desktop minimal pill navigation: HOME / CATEGORIES / CONTACT -->
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link is-active" data-nav="home">HOME</a>
+        <a href="#categories" class="nav-link" data-nav="categories">CATEGORIES</a>
+        <button
+          type="button"
+          class="nav-link nav-link--btn"
+          data-open-contact
+          aria-haspopup="dialog"
+          aria-controls="contact-modal"
+        >
+          CONTACT
+        </button>
+      </nav>
+
+      <!-- Mobile compact 3-line menu trigger -->
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-dropdown"
+      >
+        <span class="menu-toggle-line"></span>
+        <span class="menu-toggle-line"></span>
+        <span class="menu-toggle-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile compact dropdown sheet: ONLY HOME and CONTACT -->
+    <div class="mobile-dropdown" id="mobile-dropdown" hidden aria-hidden="true">
+      <nav class="mobile-dropdown-nav" aria-label="Mobile navigation">
+        <a href="#home" class="mobile-dropdown-link" data-mobile-close>HOME</a>
+        <button
+          type="button"
+          class="mobile-dropdown-link mobile-dropdown-btn"
+          data-open-contact
+          data-mobile-close
+          aria-haspopup="dialog"
+          aria-controls="contact-modal"
+        >
+          CONTACT
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       MAIN CONTENT — Short, poetic digital cover & literary call (~3–4 screens)
+       ======================================================================== -->
+  <main id="main-content">
+
+    <!-- ----------------------------------------------------------------------
+         SCREEN 1: HERO — Digital magazine cover with bilingual atmosphere
+         ---------------------------------------------------------------------- -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <!-- Ambient bilingual literary typography composition -->
+      <div class="hero-backdrop" aria-hidden="true">
+        <span class="ghost-word gw-1 ml-ghost" data-parallax="0.12">കവിത</span>
+        <span class="ghost-word gw-2" data-parallax="0.08">POETRY</span>
+        <span class="ghost-word gw-3 gw-underline" data-parallax="0.15">STORIES</span>
+        <span class="ghost-word gw-4 ml-ghost" data-parallax="0.1">കഥ</span>
+        <span class="ghost-word gw-5" data-parallax="0.09">ESSAYS</span>
+        <span class="ghost-word gw-6 ml-ghost" data-parallax="0.13">ലേഖനം</span>
+        <span class="ghost-word gw-7" data-parallax="0.11">PHOTOGRAPHY</span>
+        <span class="ghost-word gw-8 ml-ghost gw-warm" data-parallax="0.14">ചിത്രം</span>
+        <span class="ghost-word gw-9 ml-ghost" data-parallax="0.09">കല</span>
+        <span class="ghost-word gw-10" data-parallax="0.12">ART</span>
+        <span class="ghost-word gw-11 ml-ghost" data-parallax="0.1">ഓർമ്മ</span>
+        <span class="ghost-word gw-12" data-parallax="0.07">MEMORIES</span>
+        <span class="ghost-word gw-13 ml-ghost" data-parallax="0.08">ശബ്ദം</span>
+        <span class="ghost-word gw-14" data-parallax="0.11">VOICE</span>
+      </div>
+
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <p class="eyebrow hero-eyebrow hero-enter">GEC WAYANAD • MAGAZINE 2026–27</p>
+
+        <h1 class="hero-title hero-enter hero-enter--2" id="hero-heading">
+          <span class="hero-line">DON'T JUST READ</span>
+          <span class="hero-line">THE MAGAZINE.</span>
+          <span class="hero-line hero-line--accent">HELP CREATE IT.</span>
+        </h1>
+
+        <p class="hero-ml ml-text hero-enter hero-enter--3" lang="ml">
+          നിങ്ങളുടെ വാക്കുകൾക്ക് ഇവിടെ ഒരു ഇടമുണ്ട്.
+        </p>
+
+        <div class="hero-actions hero-enter hero-enter--4">
+          <button
+            type="button"
+            class="btn btn-primary btn-glow"
+            data-open-submit
+            aria-haspopup="dialog"
+            aria-controls="submit-modal"
+          >
+            <span>SUBMIT YOUR WORK</span>
+            <span class="btn-arrow" aria-hidden="true">↗</span>
+          </button>
+          <a href="#editorial" class="btn-link-down">
+            <span>EXPLORE THE CALL</span>
+            <span class="btn-down-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-meta-row hero-enter hero-enter--5" aria-label="Magazine edition details">
+        <span>CONTENT CALL 26–27</span>
+        <span class="meta-dot" aria-hidden="true">•</span>
+        <span class="ml-text" lang="ml">വാക്കുകൾക്ക് ഒരു വേദി</span>
+        <span class="meta-dot" aria-hidden="true">•</span>
+        <span>GEC WAYANAD</span>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         SCREEN 2: COMPACT EDITORIAL SPLIT — Literary soul & CSS magazine folio
+         ---------------------------------------------------------------------- -->
+    <section class="section editorial-section" id="editorial" aria-labelledby="editorial-heading">
+      <div class="container">
+        <div class="editorial-split reveal">
+          <div class="editorial-copy">
+            <p class="eyebrow">01 / EDITORIAL</p>
+            <p class="editorial-ml ml-text" lang="ml">എഴുതാം.</p>
+            <h2 class="section-heading" id="editorial-heading">
+              EVERY CAMPUS HAS STORIES.<br />
+              SOME OF THEM<br />
+              <span class="accent-text">DESERVE A PAGE.</span>
+            </h2>
+            <p class="editorial-sub">
+              <span class="ml-text" lang="ml">ഓർമ്മകൾ, വരികൾ, ചിത്രങ്ങൾ</span>
+              <span class="editorial-sep" aria-hidden="true">—</span>
+              original voices from GEC Wayanad.
+            </p>
+          </div>
+
+          <!-- Pure CSS stylized magazine page composition (no stock images) -->
+          <div class="folio-stage" aria-hidden="true">
+            <div class="folio-sheet folio-sheet--back">
+              <div class="folio-sheet-meta">
+                <span>CONTENT CALL</span>
+                <span>26–27</span>
+              </div>
+              <div class="folio-ruled-block">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+
+            <div class="folio-sheet folio-sheet--front">
+              <span class="crop-mark cm-tl"></span>
+              <span class="crop-mark cm-tr"></span>
+              <span class="crop-mark cm-bl"></span>
+              <span class="crop-mark cm-br"></span>
+
+              <div class="folio-top">
+                <span class="folio-tag">GECW • LIT</span>
+                <span class="folio-dot"></span>
+              </div>
+
+              <div class="folio-center">
+                <span class="folio-ml-mark ml-text" lang="ml">വാക്ക്</span>
+                <div class="folio-hairline"></div>
+                <p class="folio-note ml-text" lang="ml">പറയാത്ത കഥകൾക്കും ഒരു ഇടമുണ്ട്.</p>
+              </div>
+
+              <div class="folio-lines">
+                <span></span>
+                <span></span>
+                <span class="short"></span>
+              </div>
+
+              <div class="folio-bottom">
+                <span>MAGAZINE 2026–27</span>
+                <span>FOLIO</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         SCREEN 3: CONTENTS INDEX — Minimal Malayalam + English literary index
+         ---------------------------------------------------------------------- -->
+    <section class="section index-section" id="categories" aria-labelledby="index-heading">
+      <div class="container">
+        <div class="index-header reveal">
+          <div>
+            <p class="eyebrow">02 / CONTENTS</p>
+            <h2 class="section-heading index-heading" id="index-heading">
+              INDEX
+              <span class="index-heading-ml ml-text" lang="ml">ഉള്ളടക്കം</span>
+            </h2>
+          </div>
+          <p class="index-caption">Select a form to start a submission.</p>
+        </div>
+
+        <!-- Populated from window.SITE_CONFIG.SUBMISSION_CATEGORIES in js/config.js -->
+        <ul class="literary-index reveal" id="literary-index" aria-label="Submission forms index"></ul>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         SCREEN 4: CLOSING LITERARY CALL
+         ---------------------------------------------------------------------- -->
+    <section class="section closing-section" id="submit" aria-labelledby="closing-heading">
+      <div class="closing-glow" aria-hidden="true"></div>
+      <div class="container closing-inner reveal">
+        <p class="closing-ml ml-text" lang="ml">നിങ്ങളുടെ ശബ്ദം അടുത്ത പേജാകട്ടെ.</p>
+
+        <h2 class="closing-heading" id="closing-heading">
+          YOUR WORDS.<br />
+          <span class="accent-text">OUR NEXT PAGE.</span>
+        </h2>
+
+        <div class="closing-action">
+          <button
+            type="button"
+            class="btn btn-primary btn-lg btn-glow"
+            data-open-submit
+            aria-haspopup="dialog"
+            aria-controls="submit-modal"
+          >
+            <span>SUBMIT YOUR WORK</span>
+            <span class="btn-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <p class="closing-meta">GEC WAYANAD MAGAZINE • 2026–27</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER — Institutional identity preserved (minimal nav: HOME / CONTACT)
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-college">GOVT ENGINEERING COLLEGE WAYANAD</p>
+          <p class="footer-sub">College Union 26–27 • Magazine</p>
+          <p class="footer-address">
+            Thalappuzha PO, Mananthavady, Wayanad, Kerala — 670644
+          </p>
+          <div class="footer-links-row" id="footer-extra-links" hidden></div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#home" class="footer-nav-link">HOME</a>
+          <button
+            type="button"
+            class="footer-nav-link footer-nav-btn"
+            data-open-contact
+            aria-haspopup="dialog"
+            aria-controls="contact-modal"
+          >
+            CONTACT
+          </button>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          © <span id="copyright-year">2026</span> GEC Wayanad Magazine
+        </p>
+        <button type="button" class="back-to-top" id="back-to-top">
+          <span>BACK TO TOP</span>
+          <span aria-hidden="true">↑</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       FLOATING CIRCULAR CTA BADGE — Opens custom submission form
+       ======================================================================== -->
+  <button
+    type="button"
+    class="floating-badge"
+    id="floating-badge"
+    data-open-submit
+    aria-haspopup="dialog"
+    aria-controls="submit-modal"
+    aria-label="Content Call 2026–27 — Submit Your Work"
+  >
+    <svg viewBox="0 0 120 120" class="floating-badge-svg" aria-hidden="true">
+      <defs>
+        <path
+          id="badge-text-circle"
+          d="M 60, 60 m -43, 0 a 43,43 0 1,1 86,0 a 43,43 0 1,1 -86,0"
+        />
+      </defs>
+      <text class="floating-badge-text">
+        <textPath href="#badge-text-circle" startOffset="0%" textLength="264" lengthAdjust="spacing">
+          CONTENT CALL 2026–27 • SUBMIT •
+        </textPath>
+      </text>
+    </svg>
+    <span class="floating-badge-arrow" aria-hidden="true">↗</span>
+  </button>
+
+  <!-- ========================================================================
+       CUSTOM SUBMISSION FORM MODAL (Backend-ready for Google Apps Script)
+       ======================================================================== -->
+  <div
+    class="modal-overlay"
+    id="submit-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="submit-modal-title"
+    hidden
+  >
+    <div class="modal-card modal-card--form" role="document">
+      <div class="modal-header">
+        <div>
+          <span class="pill-badge modal-eyebrow">CONTENT CALL 26–27</span>
+          <h2 class="modal-title modal-title--submit" id="submit-modal-title">
+            YOUR WORDS.<br />
+            <span class="accent-text">LET'S GIVE THEM A PAGE.</span>
+          </h2>
+        </div>
+        <button
+          type="button"
+          class="modal-close"
+          data-close-submit
+          aria-label="Close submission form"
+        >
+          <span aria-hidden="true">×</span>
+        </button>
+      </div>
+
+      <!-- Shown automatically while SUBMISSION_API_URL is empty in js/config.js -->
+      <p class="demo-banner" id="demo-banner" hidden>
+        <strong>Demo mode:</strong> Preview only — no data is sent until
+        <code>SUBMISSION_API_URL</code> is configured in <code>js/config.js</code>.
+      </p>
+
+      <!-- Compact 3-step editorial progress indicator -->
+      <div class="form-stepper" id="form-stepper" role="tablist" aria-label="Submission progress">
+        <div class="stepper-item is-active" data-step-indicator="1">
+          <span class="stepper-num">01</span>
+          <span class="stepper-label">YOU</span>
+        </div>
+        <span class="stepper-line" aria-hidden="true"></span>
+        <div class="stepper-item" data-step-indicator="2">
+          <span class="stepper-num">02</span>
+          <span class="stepper-label">YOUR WORK</span>
+        </div>
+        <span class="stepper-line" aria-hidden="true"></span>
+        <div class="stepper-item" data-step-indicator="3">
+          <span class="stepper-num">03</span>
+          <span class="stepper-label">SUBMIT</span>
+        </div>
+      </div>
+
+      <div class="modal-divider" aria-hidden="true"></div>
+
+      <!-- Custom submission form rendered dynamically from FORM_FIELDS in js/config.js -->
+      <form id="submission-form" novalidate>
+        <div class="form-step is-active" data-form-step="1">
+          <div class="form-grid" id="form-fields-step-1"></div>
+        </div>
+
+        <div class="form-step" data-form-step="2" hidden>
+          <div class="form-grid" id="form-fields-step-2"></div>
+        </div>
+
+        <div class="form-step" data-form-step="3" hidden>
+          <p class="review-intro">Review your details before sending.</p>
+          <dl class="review-summary" id="review-summary"></dl>
+        </div>
+
+        <p class="form-alert" id="form-alert" role="alert" hidden></p>
+
+        <div class="form-actions" id="form-actions">
+          <button type="button" class="btn btn-ghost" id="form-prev" hidden>
+            <span aria-hidden="true">←</span>
+            <span>BACK</span>
+          </button>
+
+          <button type="button" class="btn btn-primary btn-form-next" id="form-next">
+            <span>CONTINUE</span>
+            <span aria-hidden="true">→</span>
+          </button>
+
+          <button type="submit" class="btn btn-primary btn-glow btn-form-submit" id="form-submit-btn" hidden>
+            <span class="submit-btn-label">SUBMIT TO MAGAZINE</span>
+            <span class="btn-arrow" aria-hidden="true">↗</span>
+            <span class="btn-spinner" aria-hidden="true" hidden></span>
+          </button>
+        </div>
+      </form>
+
+      <!-- Success state -->
+      <div class="submit-success" id="submit-success" hidden aria-live="polite">
+        <div class="success-mark" aria-hidden="true">✓</div>
+        <p class="pill-badge success-badge" id="success-badge">RECEIVED</p>
+        <h3 class="success-title" id="success-title">SUBMISSION RECEIVED.</h3>
+        <p class="success-copy" id="success-copy">
+          Thank you for adding your voice to the magazine.
+        </p>
+        <p class="success-ml ml-text" lang="ml">അടുത്ത പേജ് നിങ്ങളുടേതാകാം.</p>
+        <div class="success-actions">
+          <button type="button" class="btn btn-ghost" id="submit-another">
+            SUBMIT ANOTHER
+          </button>
+          <button type="button" class="btn btn-primary" data-close-submit>
+            CLOSE
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       CONTACT MODAL — Dark translucent editorial contact cards
+       ======================================================================== -->
+  <div
+    class="modal-overlay"
+    id="contact-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="contact-modal-title"
+    hidden
+  >
+    <div class="modal-card" role="document">
+      <div class="modal-header">
+        <div>
+          <span class="pill-badge modal-eyebrow">CONTENT CALL 26–27</span>
+          <h2 class="modal-title" id="contact-modal-title">Contact Magazine Team</h2>
+        </div>
+        <button
+          type="button"
+          class="modal-close"
+          data-close-contact
+          aria-label="Close contact dialog"
+        >
+          <span aria-hidden="true">×</span>
+        </button>
+      </div>
+
+      <div class="modal-divider" aria-hidden="true"></div>
+
+      <!-- Populated dynamically from window.SITE_CONFIG.CONTACTS in js/config.js -->
+      <div class="modal-contacts" id="modal-contacts"></div>
+    </div>
+  </div>
+
+  <!-- Scripts (relative paths for GitHub Pages) -->
+  <script src="./js/config.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
