@@ -1,28 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="GEC Wayanad Magazine Content Call 2026–27. Don't just read the magazine — help create it. നിങ്ങളുടെ വാക്കുകൾക്ക് ഇവിടെ ഒരു ഇടമുണ്ട്."
-  />
-  <meta name="theme-color" content="#24201c" />
+  <meta name="description"
+    content="GEC Wayanad Magazine Content Call 2026–27. Don't just read the magazine — help create it. A canvas for campus stories, verses, art, and engineering ideas." />
+  <meta name="theme-color" content="#ebe2d7" />
   <title>Content Call 2026–27 — GEC Wayanad Magazine</title>
 
-  <!-- Fonts: Contemporary editorial sans + Malayalam literary Unicode font -->
+  <!-- Fonts: Contemporary editorial sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manjari:wght@400;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet" />
 
   <!-- Relative stylesheet paths for GitHub Pages compatibility -->
   <link rel="stylesheet" href="./css/tokens.css" />
   <link rel="stylesheet" href="./css/styles.css" />
   <link rel="stylesheet" href="./css/responsive.css" />
 </head>
+
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
@@ -32,14 +31,8 @@
   <header class="site-header" id="site-header">
     <div class="header-inner">
       <a href="#home" class="brand-link" aria-label="GEC Wayanad Magazine — Home">
-        <img
-          src="./assets/gecw-emblem.svg"
-          alt="Government Engineering College Wayanad emblem"
-          class="brand-emblem"
-          id="brand-emblem"
-          width="36"
-          height="36"
-        />
+        <img src="./assets/gecw-emblem.svg" alt="Government Engineering College Wayanad emblem" class="brand-emblem"
+          id="brand-emblem" width="36" height="36" />
         <span class="brand-text">
           <span class="brand-title">GEC WAYANAD</span>
           <span class="brand-sub">COLLEGE UNION 26–27</span>
@@ -49,27 +42,16 @@
       <!-- Desktop minimal pill navigation: HOME / CATEGORIES / CONTACT -->
       <nav class="header-nav" aria-label="Primary navigation">
         <a href="#home" class="nav-link is-active" data-nav="home">HOME</a>
-        <a href="#categories" class="nav-link" data-nav="categories">CATEGORIES</a>
-        <button
-          type="button"
-          class="nav-link nav-link--btn"
-          data-open-contact
-          aria-haspopup="dialog"
-          aria-controls="contact-modal"
-        >
+        <a href="#editorial" class="nav-link" data-nav="editorial">MAGAZINE</a>
+        <button type="button" class="nav-link nav-link--btn" data-open-contact aria-haspopup="dialog"
+          aria-controls="contact-modal">
           CONTACT
         </button>
       </nav>
 
       <!-- Mobile compact 3-line menu trigger -->
-      <button
-        type="button"
-        class="menu-toggle"
-        id="menu-toggle"
-        aria-label="Open navigation menu"
-        aria-expanded="false"
-        aria-controls="mobile-dropdown"
-      >
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false"
+        aria-controls="mobile-dropdown">
         <span class="menu-toggle-line"></span>
         <span class="menu-toggle-line"></span>
         <span class="menu-toggle-line"></span>
@@ -80,14 +62,8 @@
     <div class="mobile-dropdown" id="mobile-dropdown" hidden aria-hidden="true">
       <nav class="mobile-dropdown-nav" aria-label="Mobile navigation">
         <a href="#home" class="mobile-dropdown-link" data-mobile-close>HOME</a>
-        <button
-          type="button"
-          class="mobile-dropdown-link mobile-dropdown-btn"
-          data-open-contact
-          data-mobile-close
-          aria-haspopup="dialog"
-          aria-controls="contact-modal"
-        >
+        <button type="button" class="mobile-dropdown-link mobile-dropdown-btn" data-open-contact data-mobile-close
+          aria-haspopup="dialog" aria-controls="contact-modal">
           CONTACT
         </button>
       </nav>
@@ -100,25 +76,25 @@
   <main id="main-content">
 
     <!-- ----------------------------------------------------------------------
-         SCREEN 1: HERO — Digital magazine cover with bilingual atmosphere
+         SCREEN 1: HERO — English editorial cover composition
          ---------------------------------------------------------------------- -->
     <section class="hero" id="home" aria-labelledby="hero-heading">
-      <!-- Ambient bilingual literary typography composition -->
+      <!-- Ambient English editorial & creative typography -->
       <div class="hero-backdrop" aria-hidden="true">
-        <span class="ghost-word gw-1 ml-ghost" data-parallax="0.12">കവിത</span>
-        <span class="ghost-word gw-2" data-parallax="0.08">POETRY</span>
+        <span class="ghost-word gw-1" data-parallax="0.12">POETRY</span>
+        <span class="ghost-word gw-2" data-parallax="0.08">VOICE</span>
         <span class="ghost-word gw-3 gw-underline" data-parallax="0.15">STORIES</span>
-        <span class="ghost-word gw-4 ml-ghost" data-parallax="0.1">കഥ</span>
+        <span class="ghost-word gw-4" data-parallax="0.1">CRAFT</span>
         <span class="ghost-word gw-5" data-parallax="0.09">ESSAYS</span>
-        <span class="ghost-word gw-6 ml-ghost" data-parallax="0.13">ലേഖനം</span>
+        <span class="ghost-word gw-6" data-parallax="0.13">IDEAS</span>
         <span class="ghost-word gw-7" data-parallax="0.11">PHOTOGRAPHY</span>
-        <span class="ghost-word gw-8 ml-ghost gw-warm" data-parallax="0.14">ചിത്രം</span>
-        <span class="ghost-word gw-9 ml-ghost" data-parallax="0.09">കല</span>
-        <span class="ghost-word gw-10" data-parallax="0.12">ART</span>
-        <span class="ghost-word gw-11 ml-ghost" data-parallax="0.1">ഓർമ്മ</span>
-        <span class="ghost-word gw-12" data-parallax="0.07">MEMORIES</span>
-        <span class="ghost-word gw-13 ml-ghost" data-parallax="0.08">ശബ്ദം</span>
-        <span class="ghost-word gw-14" data-parallax="0.11">VOICE</span>
+        <span class="ghost-word gw-8 gw-warm" data-parallax="0.14">SKETCH</span>
+        <span class="ghost-word gw-9" data-parallax="0.09">ART</span>
+        <span class="ghost-word gw-10" data-parallax="0.12">DESIGN</span>
+        <span class="ghost-word gw-11" data-parallax="0.1">MEMORIES</span>
+        <span class="ghost-word gw-12" data-parallax="0.07">CAMPUS</span>
+        <span class="ghost-word gw-13" data-parallax="0.08">INK</span>
+        <span class="ghost-word gw-14" data-parallax="0.11">PAGES</span>
       </div>
 
       <div class="hero-glow" aria-hidden="true"></div>
@@ -132,18 +108,13 @@
           <span class="hero-line hero-line--accent">HELP CREATE IT.</span>
         </h1>
 
-        <p class="hero-ml ml-text hero-enter hero-enter--3" lang="ml">
-          നിങ്ങളുടെ വാക്കുകൾക്ക് ഇവിടെ ഒരു ഇടമുണ്ട്.
+        <p class="hero-subtitle hero-enter hero-enter--3">
+          A canvas for campus stories, verses, art, and engineering ideas.
         </p>
 
         <div class="hero-actions hero-enter hero-enter--4">
-          <button
-            type="button"
-            class="btn btn-primary btn-glow"
-            data-open-submit
-            aria-haspopup="dialog"
-            aria-controls="submit-modal"
-          >
+          <button type="button" class="btn btn-primary btn-glow" data-open-submit aria-haspopup="dialog"
+            aria-controls="submit-modal">
             <span>SUBMIT YOUR WORK</span>
             <span class="btn-arrow" aria-hidden="true">↗</span>
           </button>
@@ -157,71 +128,211 @@
       <div class="hero-meta-row hero-enter hero-enter--5" aria-label="Magazine edition details">
         <span>CONTENT CALL 26–27</span>
         <span class="meta-dot" aria-hidden="true">•</span>
-        <span class="ml-text" lang="ml">വാക്കുകൾക്ക് ഒരു വേദി</span>
+        <span>VOICES OF CAMPUS</span>
         <span class="meta-dot" aria-hidden="true">•</span>
         <span>GEC WAYANAD</span>
       </div>
     </section>
 
     <!-- ----------------------------------------------------------------------
-         SCREEN 2: COMPACT EDITORIAL SPLIT — Literary soul & CSS magazine folio
+         SCREEN 2: EVERY CAMPUS HAS STORIES + 3D ANIMATED SPREAD (LIT + ENGINE)
          ---------------------------------------------------------------------- -->
     <section class="section editorial-section" id="editorial" aria-labelledby="editorial-heading">
       <div class="container">
         <div class="editorial-split reveal">
           <div class="editorial-copy">
-            <p class="eyebrow">01 / EDITORIAL</p>
-            <p class="editorial-ml ml-text" lang="ml">എഴുതാം.</p>
+            <p class="eyebrow">01 / THE ISSUE</p>
             <h2 class="section-heading" id="editorial-heading">
               EVERY CAMPUS HAS STORIES.<br />
               SOME OF THEM<br />
               <span class="accent-text">DESERVE A PAGE.</span>
             </h2>
             <p class="editorial-sub">
-              <span class="ml-text" lang="ml">ഓർമ്മകൾ, വരികൾ, ചിത്രങ്ങൾ</span>
-              <span class="editorial-sep" aria-hidden="true">—</span>
-              original voices from GEC Wayanad.
+              Where campus literature, visual art, and engineering imagination meet in print.
             </p>
           </div>
 
-          <!-- Pure CSS stylized magazine page composition (no stock images) -->
-          <div class="folio-stage" aria-hidden="true">
-            <div class="folio-sheet folio-sheet--back">
-              <div class="folio-sheet-meta">
-                <span>CONTENT CALL</span>
-                <span>26–27</span>
-              </div>
-              <div class="folio-ruled-block">
-                <span></span><span></span><span></span><span></span><span></span>
-              </div>
-            </div>
+          <!-- RIGHT SIDE: THE UNFINISHED MANUSCRIPT (auto-evolving physical editorial sheet) -->
+          <div class="manuscript-stage" id="manuscript-stage" aria-label="Editorial manuscript preparation visual">
+            <div class="manuscript-sheet" id="manuscript-sheet" data-state="a" data-phase="1">
+              <!-- Subtle grid / printer alignment marks -->
+              <span class="ms-align ms-align--tl" aria-hidden="true"></span>
+              <span class="ms-align ms-align--tr" aria-hidden="true"></span>
+              <span class="ms-align ms-align--bl" aria-hidden="true"></span>
+              <span class="ms-align ms-align--br" aria-hidden="true"></span>
 
-            <div class="folio-sheet folio-sheet--front">
-              <span class="crop-mark cm-tl"></span>
-              <span class="crop-mark cm-tr"></span>
-              <span class="crop-mark cm-bl"></span>
-              <span class="crop-mark cm-br"></span>
-
-              <div class="folio-top">
-                <span class="folio-tag">GECW • LIT</span>
-                <span class="folio-dot"></span>
+              <!-- Top editorial header -->
+              <div class="ms-header">
+                <span class="ms-meta">CONTENT CALL 26—27</span>
+                <span class="ms-meta ms-meta--gecw">GECW</span>
+                <span class="ms-page-num" id="ms-page-num">01</span>
               </div>
 
-              <div class="folio-center">
-                <span class="folio-ml-mark ml-text" lang="ml">വാക്ക്</span>
-                <div class="folio-hairline"></div>
-                <p class="folio-note ml-text" lang="ml">പറയാത്ത കഥകൾക്കും ഒരു ഇടമുണ്ട്.</p>
+              <div class="ms-rule-top" aria-hidden="true"></div>
+
+              <!-- Manuscript visual workspace -->
+              <div class="ms-canvas">
+                <!-- STATE A: Campus Corridor / Quiet Arches -->
+                <div class="ms-scene ms-scene--a">
+                  <!-- Monochrome documentary campus photograph (partially overlapping sheet edge) -->
+                  <figure class="ms-photo ms-photo--a">
+                    <svg class="ms-photo-svg" viewBox="0 0 210 150" role="img" aria-label="Monochrome campus corridor photograph">
+                      <defs>
+                        <filter id="filmGrainA">
+                          <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" />
+                          <feColorMatrix type="saturate" values="0" />
+                          <feComponentTransfer><feFuncA type="linear" slope="0.14" /></feComponentTransfer>
+                          <feBlend in="SourceGraphic" mode="multiply" />
+                        </filter>
+                      </defs>
+                      <rect width="210" height="150" fill="#D5D2CD" />
+                      <!-- Sunlit corridor perspective -->
+                      <polygon points="0,0 210,0 165,44 45,44" fill="#B8B3AC" />
+                      <polygon points="0,150 210,150 165,112 45,112" fill="#8E8982" />
+                      <rect x="45" y="44" width="120" height="68" fill="#EFECE7" />
+                      <!-- Corridor pillars & arches -->
+                      <rect x="18" y="18" width="16" height="120" fill="#2A2724" />
+                      <rect x="52" y="34" width="12" height="88" fill="#46423E" />
+                      <rect x="176" y="18" width="16" height="120" fill="#2A2724" />
+                      <rect x="146" y="34" width="12" height="88" fill="#46423E" />
+                      <path d="M64 44 Q105 16 146 44" fill="none" stroke="#2A2724" stroke-width="4" />
+                      <!-- Diagonal sunlight & student silhouette in corridor -->
+                      <polygon points="64,112 128,112 178,150 38,150" fill="#DDD9D2" fill-opacity="0.7" />
+                      <circle cx="106" cy="79" r="5" fill="#23201D" />
+                      <path d="M99 112 L101 86 Q106 83 111 86 L113 112 Z" fill="#23201D" />
+                      <rect width="210" height="150" fill="transparent" filter="url(#filmGrainA)" />
+                    </svg>
+                  </figure>
+
+                  <!-- Sparse editorial copy & correction marks -->
+                  <div class="ms-copy-block ms-copy-block--a">
+                    <span class="ms-tag">DRAFT</span>
+                    <p class="ms-short-line">QUIET CORRIDOR, MORNING LIGHT</p>
+                    <p class="ms-strike-line">
+                      <span class="ms-strike-text">UNTITLED CAMPUS NOTE</span>
+                      <span class="ms-strike-bar" aria-hidden="true"></span>
+                    </p>
+                  </div>
+
+                  <!-- Thin red/orange editorial correction line (draws smoothly in Phase 2) -->
+                  <svg class="ms-marks ms-marks--a" viewBox="0 0 260 280" fill="none" aria-hidden="true">
+                    <path class="ms-draw-line" d="M22 186 H178" stroke="#D94814" stroke-width="1.4" stroke-linecap="round" />
+                    <path class="ms-draw-bracket" d="M18 172 H12 V204 H18" stroke="#D94814" stroke-width="1.2" />
+                    <path class="ms-draw-circle" d="M196 184 C208 178, 224 182, 220 194 C216 204, 194 202, 194 190 Z" stroke="#D94814" stroke-width="1.15" />
+                  </svg>
+
+                  <!-- Layered physical paper clipping (slides in during Phase 4) -->
+                  <div class="ms-clipping ms-clipping--a">
+                    <span class="ms-clipping-label">SELECTED</span>
+                    <span class="ms-clipping-note">KEEP FRAME · SET P.01</span>
+                  </div>
+                </div>
+
+                <!-- STATE B: Courtyard Trees + Subtle Printed Malayalam Literary Element -->
+                <div class="ms-scene ms-scene--b">
+                  <figure class="ms-photo ms-photo--b">
+                    <svg class="ms-photo-svg" viewBox="0 0 210 150" role="img" aria-label="Monochrome campus trees and steps photograph">
+                      <defs>
+                        <filter id="filmGrainB">
+                          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" />
+                          <feColorMatrix type="saturate" values="0" />
+                          <feComponentTransfer><feFuncA type="linear" slope="0.14" /></feComponentTransfer>
+                          <feBlend in="SourceGraphic" mode="multiply" />
+                        </filter>
+                      </defs>
+                      <rect width="210" height="150" fill="#E4E1DC" />
+                      <!-- Misty hills & courtyard steps -->
+                      <path d="M0 96 Q65 76 128 90 T210 82 L210 150 L0 150 Z" fill="#C4C0B9" />
+                      <rect x="0" y="114" width="210" height="10" fill="#7D7871" />
+                      <rect x="0" y="126" width="210" height="11" fill="#524E48" />
+                      <rect x="0" y="139" width="210" height="11" fill="#2A2724" />
+                      <!-- Tree trunk & canopy -->
+                      <path d="M52 114 L56 54 L64 54 L68 114 Z" fill="#23201D" />
+                      <circle cx="60" cy="44" r="28" fill="#3B3733" />
+                      <circle cx="84" cy="52" r="22" fill="#4E4A45" />
+                      <circle cx="40" cy="54" r="20" fill="#2B2825" />
+                      <!-- Distant figure on steps -->
+                      <circle cx="152" cy="98" r="4" fill="#23201D" />
+                      <rect x="148" y="103" width="8" height="16" fill="#23201D" />
+                      <rect width="210" height="150" fill="transparent" filter="url(#filmGrainB)" />
+                    </svg>
+                  </figure>
+
+                  <div class="ms-copy-block ms-copy-block--b">
+                    <span class="ms-tag">EDITORIAL</span>
+                    <p class="ms-ml-printed" lang="ml">അക്ഷരങ്ങൾ</p>
+                    <p class="ms-strike-line">
+                      <span class="ms-strike-text">FIRST VERSE CUT</span>
+                      <span class="ms-strike-bar" aria-hidden="true"></span>
+                    </p>
+                  </div>
+
+                  <svg class="ms-marks ms-marks--b" viewBox="0 0 260 280" fill="none" aria-hidden="true">
+                    <path class="ms-draw-line" d="M24 218 H194" stroke="#D94814" stroke-width="1.4" stroke-linecap="round" />
+                    <path class="ms-draw-bracket" d="M214 68 H222 V174 H214" stroke="#D94814" stroke-width="1.2" />
+                    <path class="ms-draw-circle" d="M38 206 L44 212 L56 198" stroke="#D94814" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+
+                  <div class="ms-clipping ms-clipping--b">
+                    <span class="ms-clipping-label">PROOF OK</span>
+                    <span class="ms-clipping-note">GEC WAYANAD · 02</span>
+                  </div>
+                </div>
+
+                <!-- STATE C: Editor's Desk & Books -->
+                <div class="ms-scene ms-scene--c">
+                  <figure class="ms-photo ms-photo--c">
+                    <svg class="ms-photo-svg" viewBox="0 0 210 150" role="img" aria-label="Monochrome open notebook and books photograph">
+                      <defs>
+                        <filter id="filmGrainC">
+                          <feTurbulence type="fractalNoise" baseFrequency="0.88" numOctaves="2" stitchTiles="stitch" />
+                          <feColorMatrix type="saturate" values="0" />
+                          <feComponentTransfer><feFuncA type="linear" slope="0.14" /></feComponentTransfer>
+                          <feBlend in="SourceGraphic" mode="multiply" />
+                        </filter>
+                      </defs>
+                      <rect width="210" height="150" fill="#DCD8D2" />
+                      <!-- Desk surface & window light -->
+                      <polygon points="0,104 210,92 210,150 0,150" fill="#635F59" />
+                      <polygon points="120,0 210,0 210,92 84,100" fill="#EFECE7" fill-opacity="0.65" />
+                      <!-- Stacked books -->
+                      <rect x="24" y="84" width="66" height="12" fill="#2A2724" />
+                      <rect x="28" y="73" width="58" height="11" fill="#4B4742" />
+                      <!-- Open notebook -->
+                      <polygon points="94,106 142,98 142,134 94,142" fill="#F2EFEA" stroke="#2A2724" stroke-width="1.2" />
+                      <polygon points="142,98 190,106 190,142 142,134" fill="#E6E2DC" stroke="#2A2724" stroke-width="1.2" />
+                      <line x1="104" y1="112" x2="132" y2="107" stroke="#2A2724" stroke-opacity="0.45" stroke-width="1.2" />
+                      <line x1="104" y1="120" x2="128" y2="116" stroke="#2A2724" stroke-opacity="0.45" stroke-width="1.2" />
+                      <rect width="210" height="150" fill="transparent" filter="url(#filmGrainC)" />
+                    </svg>
+                  </figure>
+
+                  <div class="ms-copy-block ms-copy-block--c">
+                    <span class="ms-tag">SELECTED</span>
+                    <p class="ms-short-line">NOTES FROM THE STUDIO</p>
+                    <p class="ms-strike-line">
+                      <span class="ms-strike-text">REVISE CAPTION</span>
+                      <span class="ms-strike-bar" aria-hidden="true"></span>
+                    </p>
+                  </div>
+
+                  <svg class="ms-marks ms-marks--c" viewBox="0 0 260 280" fill="none" aria-hidden="true">
+                    <path class="ms-draw-line" d="M24 198 H172" stroke="#D94814" stroke-width="1.4" stroke-linecap="round" />
+                    <path class="ms-draw-bracket" d="M22 46 H16 V136 H22" stroke="#D94814" stroke-width="1.2" />
+                    <path class="ms-draw-circle" d="M188 194 H216" stroke="#D94814" stroke-width="1.2" stroke-dasharray="3 3" />
+                  </svg>
+
+                  <div class="ms-clipping ms-clipping--c">
+                    <span class="ms-clipping-label">READY FOR PRINT</span>
+                    <span class="ms-clipping-note">ISSUE 26—27 · 03</span>
+                  </div>
+                </div>
               </div>
 
-              <div class="folio-lines">
-                <span></span>
-                <span></span>
-                <span class="short"></span>
-              </div>
-
-              <div class="folio-bottom">
-                <span>MAGAZINE 2026–27</span>
-                <span>FOLIO</span>
+              <!-- Bottom editorial stamp & registration -->
+              <div class="ms-footer">
+                <span class="ms-stamp" aria-hidden="true">GECW</span>
+                <span class="ms-meta">MANUSCRIPT · EDIT</span>
               </div>
             </div>
           </div>
@@ -230,53 +341,16 @@
     </section>
 
     <!-- ----------------------------------------------------------------------
-         SCREEN 3: CONTENTS INDEX — Minimal Malayalam + English literary index
+         SMALL CLOSING LINE — Placed right above the footer (small & understated)
          ---------------------------------------------------------------------- -->
-    <section class="section index-section" id="categories" aria-labelledby="index-heading">
+    <section class="closing-line-section" aria-label="Editorial closing line">
       <div class="container">
-        <div class="index-header reveal">
-          <div>
-            <p class="eyebrow">02 / CONTENTS</p>
-            <h2 class="section-heading index-heading" id="index-heading">
-              INDEX
-              <span class="index-heading-ml ml-text" lang="ml">ഉള്ളടക്കം</span>
-            </h2>
-          </div>
-          <p class="index-caption">Select a form to start a submission.</p>
+        <div class="closing-line-row">
+          <span class="closing-line-rule" aria-hidden="true"></span>
+          <p class="closing-line-text">
+            YOUR WORDS. <span>OUR NEXT PAGE.</span>
+          </p>
         </div>
-
-        <!-- Populated from window.SITE_CONFIG.SUBMISSION_CATEGORIES in js/config.js -->
-        <ul class="literary-index reveal" id="literary-index" aria-label="Submission forms index"></ul>
-      </div>
-    </section>
-
-    <!-- ----------------------------------------------------------------------
-         SCREEN 4: CLOSING LITERARY CALL
-         ---------------------------------------------------------------------- -->
-    <section class="section closing-section" id="submit" aria-labelledby="closing-heading">
-      <div class="closing-glow" aria-hidden="true"></div>
-      <div class="container closing-inner reveal">
-        <p class="closing-ml ml-text" lang="ml">നിങ്ങളുടെ ശബ്ദം അടുത്ത പേജാകട്ടെ.</p>
-
-        <h2 class="closing-heading" id="closing-heading">
-          YOUR WORDS.<br />
-          <span class="accent-text">OUR NEXT PAGE.</span>
-        </h2>
-
-        <div class="closing-action">
-          <button
-            type="button"
-            class="btn btn-primary btn-lg btn-glow"
-            data-open-submit
-            aria-haspopup="dialog"
-            aria-controls="submit-modal"
-          >
-            <span>SUBMIT YOUR WORK</span>
-            <span class="btn-arrow" aria-hidden="true">↗</span>
-          </button>
-        </div>
-
-        <p class="closing-meta">GEC WAYANAD MAGAZINE • 2026–27</p>
       </div>
     </section>
   </main>
@@ -298,13 +372,8 @@
 
         <nav class="footer-nav" aria-label="Footer navigation">
           <a href="#home" class="footer-nav-link">HOME</a>
-          <button
-            type="button"
-            class="footer-nav-link footer-nav-btn"
-            data-open-contact
-            aria-haspopup="dialog"
-            aria-controls="contact-modal"
-          >
+          <button type="button" class="footer-nav-link footer-nav-btn" data-open-contact aria-haspopup="dialog"
+            aria-controls="contact-modal">
             CONTACT
           </button>
         </nav>
@@ -325,21 +394,11 @@
   <!-- ========================================================================
        FLOATING CIRCULAR CTA BADGE — Opens custom submission form
        ======================================================================== -->
-  <button
-    type="button"
-    class="floating-badge"
-    id="floating-badge"
-    data-open-submit
-    aria-haspopup="dialog"
-    aria-controls="submit-modal"
-    aria-label="Content Call 2026–27 — Submit Your Work"
-  >
+  <button type="button" class="floating-badge" id="floating-badge" data-open-submit aria-haspopup="dialog"
+    aria-controls="submit-modal" aria-label="Content Call 2026–27 — Submit Your Work">
     <svg viewBox="0 0 120 120" class="floating-badge-svg" aria-hidden="true">
       <defs>
-        <path
-          id="badge-text-circle"
-          d="M 60, 60 m -43, 0 a 43,43 0 1,1 86,0 a 43,43 0 1,1 -86,0"
-        />
+        <path id="badge-text-circle" d="M 60, 60 m -43, 0 a 43,43 0 1,1 86,0 a 43,43 0 1,1 -86,0" />
       </defs>
       <text class="floating-badge-text">
         <textPath href="#badge-text-circle" startOffset="0%" textLength="264" lengthAdjust="spacing">
@@ -351,109 +410,297 @@
   </button>
 
   <!-- ========================================================================
-       CUSTOM SUBMISSION FORM MODAL (Backend-ready for Google Apps Script)
+       CUSTOM SUBMISSION MODAL — Content Call Form + 3-Digit Email OTP + Review
        ======================================================================== -->
-  <div
-    class="modal-overlay"
-    id="submit-modal"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="submit-modal-title"
-    hidden
-  >
+  <div class="modal-overlay" id="submit-modal" role="dialog" aria-modal="true" aria-labelledby="submit-modal-title"
+    hidden>
     <div class="modal-card modal-card--form" role="document">
       <div class="modal-header">
         <div>
           <span class="pill-badge modal-eyebrow">CONTENT CALL 26–27</span>
           <h2 class="modal-title modal-title--submit" id="submit-modal-title">
-            YOUR WORDS.<br />
-            <span class="accent-text">LET'S GIVE THEM A PAGE.</span>
+            Submit Your Work
           </h2>
         </div>
-        <button
-          type="button"
-          class="modal-close"
-          data-close-submit
-          aria-label="Close submission form"
-        >
+        <button type="button" class="modal-close" data-close-submit aria-label="Close submission form">
           <span aria-hidden="true">×</span>
         </button>
       </div>
 
       <!-- Shown automatically while SUBMISSION_API_URL is empty in js/config.js -->
       <p class="demo-banner" id="demo-banner" hidden>
-        <strong>Demo mode:</strong> Preview only — no data is sent until
-        <code>SUBMISSION_API_URL</code> is configured in <code>js/config.js</code>.
+        <strong>Demo Mode:</strong> Backend endpoint is not configured in
+        <code>js/config.js</code> yet. OTP emails and real Google Form submissions require Apps Script setup.
       </p>
-
-      <!-- Compact 3-step editorial progress indicator -->
-      <div class="form-stepper" id="form-stepper" role="tablist" aria-label="Submission progress">
-        <div class="stepper-item is-active" data-step-indicator="1">
-          <span class="stepper-num">01</span>
-          <span class="stepper-label">YOU</span>
-        </div>
-        <span class="stepper-line" aria-hidden="true"></span>
-        <div class="stepper-item" data-step-indicator="2">
-          <span class="stepper-num">02</span>
-          <span class="stepper-label">YOUR WORK</span>
-        </div>
-        <span class="stepper-line" aria-hidden="true"></span>
-        <div class="stepper-item" data-step-indicator="3">
-          <span class="stepper-num">03</span>
-          <span class="stepper-label">SUBMIT</span>
-        </div>
-      </div>
 
       <div class="modal-divider" aria-hidden="true"></div>
 
-      <!-- Custom submission form rendered dynamically from FORM_FIELDS in js/config.js -->
+      <!-- MAIN FORM VIEW -->
       <form id="submission-form" novalidate>
-        <div class="form-step is-active" data-form-step="1">
-          <div class="form-grid" id="form-fields-step-1"></div>
-        </div>
+        <!-- 1. BASIC INFORMATION -->
+        <section class="form-section" aria-labelledby="sec-basic">
+          <h3 class="form-section-title" id="sec-basic">01. Basic Information</h3>
 
-        <div class="form-step" data-form-step="2" hidden>
-          <div class="form-grid" id="form-fields-step-2"></div>
-        </div>
+          <div class="form-grid">
+            <div class="form-field form-field--full">
+              <label class="form-label" for="input-name">
+                Name <span class="form-req" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="input-name"
+                name="name"
+                class="form-control"
+                placeholder="Your full name"
+                autocomplete="name"
+                required
+              />
+              <span class="field-error" id="err-name" aria-live="polite"></span>
+            </div>
 
-        <div class="form-step" data-form-step="3" hidden>
-          <p class="review-intro">Review your details before sending.</p>
-          <dl class="review-summary" id="review-summary"></dl>
-        </div>
+            <div class="form-field">
+              <label class="form-label" for="input-semester">
+                Semester <span class="form-req" aria-hidden="true">*</span>
+              </label>
+              <select id="input-semester" name="semester" class="form-control" required>
+                <option value="">Select semester</option>
+              </select>
+              <span class="field-error" id="err-semester" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="input-branch">
+                Branch <span class="form-req" aria-hidden="true">*</span>
+              </label>
+              <select id="input-branch" name="branch" class="form-control" required>
+                <option value="">Select branch</option>
+              </select>
+              <span class="field-error" id="err-branch" aria-live="polite"></span>
+            </div>
+
+            <!-- Email Address + Get Code + 3-digit OTP verification -->
+            <div class="form-field form-field--full">
+              <label class="form-label" for="input-email">
+                Email Address <span class="form-req" aria-hidden="true">*</span>
+              </label>
+              <div class="email-otp-row">
+                <div class="email-input-wrap" id="email-input-wrap">
+                  <input
+                    type="email"
+                    id="input-email"
+                    name="email"
+                    class="form-control"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="email-verified-badge" id="email-verified-tick" hidden aria-label="Email verified">
+                    <span aria-hidden="true">✓</span> Verified
+                  </span>
+                </div>
+                <button type="button" class="btn btn-outline btn-otp-trigger" id="btn-get-code">
+                  GET CODE
+                </button>
+              </div>
+              <span class="field-error" id="err-email" aria-live="polite"></span>
+
+              <!-- 3-digit OTP verification card -->
+              <div class="otp-box" id="otp-box" hidden>
+                <div class="otp-box-head">
+                  <span class="otp-title">Verify your email</span>
+                  <button type="button" class="btn-resend-code" id="btn-resend-otp">
+                    Resend code
+                  </button>
+                </div>
+                <div class="otp-box-row">
+                  <div class="otp-digits" id="otp-digits" role="group" aria-label="3-digit verification code">
+                    <input type="text" class="form-control otp-digit" id="otp-d1" inputmode="numeric" maxlength="1" aria-label="Digit 1" />
+                    <input type="text" class="form-control otp-digit" id="otp-d2" inputmode="numeric" maxlength="1" aria-label="Digit 2" />
+                    <input type="text" class="form-control otp-digit" id="otp-d3" inputmode="numeric" maxlength="1" aria-label="Digit 3" />
+                  </div>
+                  <button type="button" class="btn btn-primary btn-otp-verify" id="btn-verify-otp">
+                    VERIFY CODE
+                  </button>
+                </div>
+                <p class="otp-status" id="otp-status" aria-live="polite"></p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. CATEGORY OF CREATIVE WORK -->
+        <section class="form-section" aria-labelledby="sec-category">
+          <h3 class="form-section-title" id="sec-category">02. Category of Creative Work</h3>
+
+          <div class="form-grid">
+            <div class="form-field form-field--full">
+              <label class="form-label" for="input-category">
+                Category of Creative Work <span class="form-req" aria-hidden="true">*</span>
+              </label>
+              <select id="input-category" name="category" class="form-control" required>
+                <option value="">Select a category</option>
+              </select>
+              <span class="field-error" id="err-category" aria-live="polite"></span>
+            </div>
+
+            <!-- Shown ONLY when Category === "Other" -->
+            <div class="form-field form-field--full" id="group-other-category" hidden>
+              <label class="form-label" for="input-other-category">
+                What kind of creative work are you submitting? <span class="form-req" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="input-other-category"
+                name="otherCategory"
+                class="form-control"
+                placeholder="e.g., Photography, Comic, Calligraphy, Script"
+              />
+              <span class="field-error" id="err-otherCategory" aria-live="polite"></span>
+            </div>
+
+            <!-- Drawing Branch: Shown ONLY when Category === "Drawing" (no extra text box for "Other") -->
+            <div class="form-field form-field--full" id="group-artwork-type" hidden>
+              <label class="form-label" for="input-artwork-type">
+                Which type of artwork is this? <span class="form-req" aria-hidden="true">*</span>
+              </label>
+              <select id="input-artwork-type" name="artworkType" class="form-control">
+                <option value="">Select type of artwork</option>
+              </select>
+              <span class="field-error" id="err-artworkType" aria-live="polite"></span>
+            </div>
+
+            <!-- Contextual Title (appears once any category is selected) -->
+            <div class="form-field form-field--full" id="group-work-title" hidden>
+              <label class="form-label" for="input-work-title">
+                <span id="work-title-label">Title of Your Work</span> <span class="form-req" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="input-work-title"
+                name="workTitle"
+                class="form-control"
+                placeholder="Enter a title"
+              />
+              <span class="field-error" id="err-workTitle" aria-live="polite"></span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. SUBMIT YOUR CREATIVE WORK (branches per category) -->
+        <section class="form-section" id="section-work" aria-labelledby="sec-work" hidden>
+          <h3 class="form-section-title" id="sec-work">03. Submit Your Creative Work</h3>
+
+          <div class="form-grid">
+            <!-- Toggle shown ONLY for non-Drawing categories -->
+            <div class="form-field form-field--full" id="group-work-mode">
+              <span class="form-label" id="work-mode-label">
+                How would you like to submit? <span class="form-req" aria-hidden="true">*</span>
+              </span>
+              <div class="mode-toggle" role="radiogroup" aria-labelledby="work-mode-label">
+                <label class="mode-option is-selected" id="opt-enter-text">
+                  <input type="radio" name="workMode" value="Enter Text" checked />
+                  <span>Enter Text</span>
+                </label>
+                <label class="mode-option" id="opt-upload-file">
+                  <input type="radio" name="workMode" value="Upload File" />
+                  <span>Upload File</span>
+                </label>
+              </div>
+              <span class="field-error" id="err-workMode" aria-live="polite"></span>
+            </div>
+
+            <!-- Large Text Area (for written/other categories when Enter Text is chosen) -->
+            <div class="form-field form-field--full" id="group-work-text">
+              <label class="form-label" for="input-work-text">
+                <span id="work-text-label">Your Work</span> <span class="form-req" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                id="input-work-text"
+                name="workText"
+                class="form-control form-control--tall"
+                rows="7"
+                placeholder="Type or copy-paste your complete work here..."
+              ></textarea>
+              <span class="field-error" id="err-workText" aria-live="polite"></span>
+            </div>
+
+            <!-- File Upload Area -->
+            <div class="form-field form-field--full" id="group-work-file" hidden>
+              <label class="form-label" for="input-work-file">
+                <span id="work-file-label">Upload File</span> <span class="form-req" aria-hidden="true">*</span>
+              </label>
+              <div class="file-drop">
+                <input type="file" id="input-work-file" name="workFile" class="file-input" />
+                <span class="field-hint" id="work-file-hint"></span>
+                <div class="file-meta" id="work-file-meta" hidden></div>
+              </div>
+              <span class="field-error" id="err-workFile" aria-live="polite"></span>
+            </div>
+
+            <!-- Author's Note (shown for non-Drawing categories) -->
+            <div class="form-field form-field--full" id="group-authors-note">
+              <label class="form-label" for="input-authors-note">
+                Author's Note <span class="optional-tag">(Optional)</span>
+              </label>
+              <textarea
+                id="input-authors-note"
+                name="authorsNote"
+                class="form-control"
+                rows="3"
+                placeholder="Share what made you write this..."
+              ></textarea>
+              <span class="field-hint" id="authors-note-hint"></span>
+              <span class="field-error" id="err-authorsNote" aria-live="polite"></span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. STUDENT PHOTOGRAPH (Required for every category) -->
+        <section class="form-section form-section--last" aria-labelledby="sec-photo">
+          <h3 class="form-section-title" id="sec-photo">04. Your Photograph</h3>
+
+          <div class="form-field form-field--full">
+            <label class="form-label" for="input-student-photo">
+              Upload Your Photo <span class="form-req" aria-hidden="true">*</span>
+            </label>
+            <div class="file-drop">
+              <input
+                type="file"
+                id="input-student-photo"
+                name="studentPhoto"
+                class="file-input"
+                accept="image/*"
+                required
+              />
+              <span class="field-hint">For publication purpose</span>
+              <div class="file-meta" id="student-photo-meta" hidden></div>
+            </div>
+            <span class="field-error" id="err-studentPhoto" aria-live="polite"></span>
+          </div>
+        </section>
 
         <p class="form-alert" id="form-alert" role="alert" hidden></p>
 
-        <div class="form-actions" id="form-actions">
-          <button type="button" class="btn btn-ghost" id="form-prev" hidden>
-            <span aria-hidden="true">←</span>
-            <span>BACK</span>
-          </button>
-
-          <button type="button" class="btn btn-primary btn-form-next" id="form-next">
-            <span>CONTINUE</span>
-            <span aria-hidden="true">→</span>
-          </button>
-
-          <button type="submit" class="btn btn-primary btn-glow btn-form-submit" id="form-submit-btn" hidden>
-            <span class="submit-btn-label">SUBMIT TO MAGAZINE</span>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary btn-glow btn-form-submit" id="btn-submit-form">
+            <span class="submit-btn-label">SUBMIT</span>
             <span class="btn-arrow" aria-hidden="true">↗</span>
             <span class="btn-spinner" aria-hidden="true" hidden></span>
           </button>
         </div>
       </form>
 
-      <!-- Success state -->
+      <!-- RESULT STATE (strictly after backend confirmation OR explicit Demo Mode) -->
       <div class="submit-success" id="submit-success" hidden aria-live="polite">
-        <div class="success-mark" aria-hidden="true">✓</div>
+        <div class="success-mark" id="success-mark" aria-hidden="true">✓</div>
         <p class="pill-badge success-badge" id="success-badge">RECEIVED</p>
         <h3 class="success-title" id="success-title">SUBMISSION RECEIVED.</h3>
         <p class="success-copy" id="success-copy">
-          Thank you for adding your voice to the magazine.
+          Thank you for adding your voice to the GEC Wayanad Magazine 2026–27.
         </p>
-        <p class="success-ml ml-text" lang="ml">അടുത്ത പേജ് നിങ്ങളുടേതാകാം.</p>
         <div class="success-actions">
           <button type="button" class="btn btn-ghost" id="submit-another">
-            SUBMIT ANOTHER
+            SUBMIT ANOTHER ENTRY
           </button>
           <button type="button" class="btn btn-primary" data-close-submit>
             CLOSE
@@ -466,26 +713,15 @@
   <!-- ========================================================================
        CONTACT MODAL — Dark translucent editorial contact cards
        ======================================================================== -->
-  <div
-    class="modal-overlay"
-    id="contact-modal"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="contact-modal-title"
-    hidden
-  >
+  <div class="modal-overlay" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title"
+    hidden>
     <div class="modal-card" role="document">
       <div class="modal-header">
         <div>
           <span class="pill-badge modal-eyebrow">CONTENT CALL 26–27</span>
           <h2 class="modal-title" id="contact-modal-title">Contact Magazine Team</h2>
         </div>
-        <button
-          type="button"
-          class="modal-close"
-          data-close-contact
-          aria-label="Close contact dialog"
-        >
+        <button type="button" class="modal-close" data-close-contact aria-label="Close contact dialog">
           <span aria-hidden="true">×</span>
         </button>
       </div>
@@ -501,4 +737,5 @@
   <script src="./js/config.js"></script>
   <script src="./js/app.js"></script>
 </body>
+
 </html>
